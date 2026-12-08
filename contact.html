@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact Us | DBL Tech</title>
+  <meta name="description" content="Contact DBL Tech in Abbottabad, Pakistan for web development, cloud solutions and cybersecurity. We reply within one working day.">
+
+  <!-- Google Fonts: Poppins (headings) and Open Sans (text) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600&family=Poppins:wght@500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Our own stylesheet -->
+  <link rel="stylesheet" href="css/style.css">
+    <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+</head>
+<body>
+
+  <!-- ========== HEADER ========== -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="logo">DBL<span>Tech</span></a>
+      <nav class="nav" aria-label="Main navigation">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="services.html">Services</a>
+        <a href="portfolio.html">Portfolio</a>
+        <a href="contact.html" class="btn">Contact Us</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- ========== PAGE BANNER ========== -->
+    <section class="banner">
+      <div class="container">
+        <p class="breadcrumb"><a href="index.html">Home</a> &rsaquo; Contact</p>
+        <h1>Contact Us</h1>
+        <p>We reply within one working day.</p>
+      </div>
+    </section>
+
+    <!-- ========== FORM AND DETAILS ========== -->
+    <section class="section">
+      <div class="container contact-grid">
+
+        <form id="contact-form" novalidate>
+          <h2 class="left-title">Send us a message</h2>
+
+          <div class="form-row">
+            <div class="field">
+              <label for="name">Name *</label>
+              <input id="name" name="name" type="text" placeholder="Your full name" autocomplete="name">
+              <small class="error" id="name-error"></small>
+            </div>
+            <div class="field">
+              <label for="email">Email *</label>
+              <input id="email" name="email" type="email" placeholder="you@example.com" autocomplete="email">
+              <small class="error" id="email-error"></small>
+            </div>
+          </div>
+
+          <div class="form-row">
+            <div class="field">
+              <label for="phone">Phone</label>
+              <input id="phone" name="phone" type="tel" placeholder="0300 0000000" autocomplete="tel">
+              <small class="error" id="phone-error"></small>
+            </div>
+            <div class="field">
+              <label for="service">Service needed</label>
+              <select id="service" name="service">
+                <option>Web Development</option>
+                <option>Cloud Solutions</option>
+                <option>Cybersecurity</option>
+                <option>Not sure yet</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="field">
+            <label for="message">Message *</label>
+            <textarea id="message" name="message" rows="5" placeholder="Tell us about your project"></textarea>
+            <small class="error" id="message-error"></small>
+          </div>
+
+          <button class="btn btn-submit" type="submit">Send Message</button>
+          <p class="form-status" id="form-status" role="status"></p>
+        </form>
+
+        <aside class="details">
+          <h2 class="left-title">Contact details</h2>
+          <div class="card details-card">
+            <p><strong>Address</strong>Abbottabad, Khyber Pakhtunkhwa</p>
+            <p><strong>Phone</strong>0321 5464794</p>
+            <p><strong>Email</strong>DBLTech115@gmail.com</p>
+            <p><strong>Hours</strong>Mon to Sat, 9:00am to 6:00pm</p>
+          </div>
+        </aside>
+
+      </div>
+    </section>
+
+    <!-- ========== FAQ ========== -->
+    <section class="section section-mist">
+      <div class="container">
+        <h2 class="section-title">Frequently asked questions</h2>
+        <p class="section-sub">Quick answers before you get in touch.</p>
+        <div class="faq">
+          <details open>
+            <summary>How long does a website take?</summary>
+            <p>Most business sites take 3 to 6 weeks, depending on size and content.</p>
+          </details>
+          <details>
+            <summary>Do you offer hosting?</summary>
+            <p>Yes, through our Cloud Solutions service.</p>
+          </details>
+          <details>
+            <summary>Can I update the site myself?</summary>
+            <p>Yes, we show you how before launch.</p>
+          </details>
+          <details>
+            <summary>Do you support us after launch?</summary>
+            <p>Yes, we offer ongoing support plans.</p>
+          </details>
+          <details>
+            <summary>How do payments work?</summary>
+            <p>We agree a fixed price upfront and split it into stages.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ========== FOOTER ========== -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <a href="index.html" class="logo">DBL<span>Tech</span></a>
+        <p>Build. Host. Protect.</p>
+        <p>Web, cloud and cybersecurity for small businesses.</p>
+      </div>
+      <div>
+        <h3>Quick links</h3>
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="services.html">Services</a>
+        <a href="portfolio.html">Portfolio</a>
+        <a href="contact.html">Contact</a>
+      </div>
+      <div>
+        <h3>Services</h3>
+        <a href="web-development.html">Web Development</a>
+        <a href="cloud.html">Cloud Solutions</a>
+        <a href="cybersecurity.html">Cybersecurity</a>
+      </div>
+      <div>
+        <h3>Contact</h3>
+        <p>Abbottabad, Pakistan</p>
+        <p>0321 5464794</p>
+        <p>DBLTech115@gmail.com</p>
+        <p>Mon-Sat, 9:00am-6:00pm</p>
+      </div>
+    </div>
+    <p class="copyright">&copy; 2026 DBL Tech. All rights reserved.</p>
+  </footer>
+  <script src="js/main.js"></script>
+  <script src="js/contact.js"></script>
+
+</body>
+</html>

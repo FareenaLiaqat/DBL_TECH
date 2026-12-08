@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portfolio | DBL Tech</title>
+  <meta name="description" content="Sample web, cloud and security projects from DBL Tech in Abbottabad, Pakistan.">
+
+  <!-- Google Fonts: Poppins (headings) and Open Sans (text) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600&family=Poppins:wght@500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Our own stylesheet -->
+  <link rel="stylesheet" href="css/style.css">
+    <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+</head>
+<body>
+
+  <!-- ========== HEADER ========== -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="logo">DBL<span>Tech</span></a>
+      <nav class="nav" aria-label="Main navigation">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="services.html">Services</a>
+        <a href="portfolio.html" class="active">Portfolio</a>
+        <a href="contact.html" class="btn">Contact Us</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- ========== PAGE BANNER ========== -->
+    <section class="banner">
+      <div class="container">
+        <p class="breadcrumb"><a href="index.html">Home</a> &rsaquo; Portfolio</p>
+        <h1>Our Work</h1>
+        <p>Sample projects across web, cloud and security.</p>
+      </div>
+    </section>
+
+    <!-- ========== FILTER BUTTONS ========== -->
+    <section class="section section-tight">
+      <div class="container filters" role="group" aria-label="Filter projects">
+        <button class="filter-btn active" type="button" data-filter="all">All</button>
+        <button class="filter-btn" type="button" data-filter="web">Web</button>
+        <button class="filter-btn" type="button" data-filter="cloud">Cloud</button>
+        <button class="filter-btn" type="button" data-filter="security">Security</button>
+      </div>
+    </section>
+
+       <!-- ========== PROJECTS ========== -->
+    <section class="section section-flush">
+      <div class="container grid grid-3" id="projects">
+        <article class="card project" data-category="web">
+          <img class="project-img" src="images/project-clinic.jpg" alt="Illustration of a medical appointment calendar" width="600" height="400" loading="lazy">
+          <div class="project-body">
+            <span class="tag">Web</span>
+            <h3>Al-Noor Clinic</h3>
+            <p>Appointment booking website</p>
+          </div>
+        </article>
+        <article class="card project" data-category="web">
+          <img class="project-img" src="images/project-grocery.jpg" alt="Illustration of a shopping basket full of fresh produce" width="600" height="400" loading="lazy">
+          <div class="project-body">
+            <span class="tag">Web</span>
+            <h3>FreshCart</h3>
+            <p>Online grocery store</p>
+          </div>
+        </article>
+        <article class="card project" data-category="web">
+          <img class="project-img" src="images/project-school.jpg" alt="Illustration of a graduation cap above an open book" width="600" height="400" loading="lazy">
+          <div class="project-body">
+            <span class="tag">Web</span>
+            <h3>BrightPath School</h3>
+            <p>School site with admissions</p>
+          </div>
+        </article>
+        <article class="card project" data-category="cloud">
+          <img class="project-img" src="images/project-accounts.jpg" alt="Illustration of a bar chart with a cloud upload icon" width="600" height="400" loading="lazy">
+          <div class="project-body">
+            <span class="tag">Cloud</span>
+            <h3>Metro Accounts</h3>
+            <p>Secure cloud storage and backups</p>
+          </div>
+        </article>
+        <article class="card project" data-category="cloud">
+          <img class="project-img" src="images/project-wholesale.jpg" alt="Illustration of warehouse shelves with boxes and a globe" width="600" height="400" loading="lazy">
+          <div class="project-body">
+            <span class="tag">Cloud</span>
+            <h3>TradeLink</h3>
+            <p>Cloud hosting for a wholesale site</p>
+          </div>
+        </article>
+        <article class="card project" data-category="security">
+          <img class="project-img" src="images/project-finance.jpg" alt="Illustration of a padlock over a rising line chart" width="600" height="400" loading="lazy">
+          <div class="project-body">
+            <span class="tag">Security</span>
+            <h3>SafeDesk Finance</h3>
+            <p>Security review and training</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- ========== CALL TO ACTION ========== -->
+    <section class="section">
+      <div class="container cta">
+        <h2>Want results like these?</h2>
+        <p>Tell us about your business and we will reply within one working day.</p>
+        <a href="contact.html" class="btn">Contact Us</a>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ========== FOOTER ========== -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <a href="index.html" class="logo">DBL<span>Tech</span></a>
+        <p>Build. Host. Protect.</p>
+        <p>Web, cloud and cybersecurity for small businesses.</p>
+      </div>
+      <div>
+        <h3>Quick links</h3>
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="services.html">Services</a>
+        <a href="portfolio.html">Portfolio</a>
+        <a href="contact.html">Contact</a>
+      </div>
+      <div>
+        <h3>Services</h3>
+        <a href="web-development.html">Web Development</a>
+        <a href="cloud.html">Cloud Solutions</a>
+        <a href="cybersecurity.html">Cybersecurity</a>
+      </div>
+      <div>
+        <h3>Contact</h3>
+        <p>Abbottabad, Pakistan</p>
+        <p>0321 5464794</p>
+        <p>DBLTech115@gmail.com</p>
+        <p>Mon-Sat, 9:00am-6:00pm</p>
+      </div>
+    </div>
+    <p class="copyright">&copy; 2026 DBL Tech. All rights reserved.</p>
+  </footer>
+  <script src="js/main.js"></script>
+  <script src="js/portfolio.js"></script>
+
+</body>
+</html>

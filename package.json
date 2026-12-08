@@ -1,0 +1,9 @@
+{
+  "name": "dbl-tech",
+  "version": "1.0.0",
+  "private": true,
+  "description": "DBL Tech website with a contact form backend",
+  "dependencies": {
+    "mongodb": "^6.10.0"
+  }
+}
