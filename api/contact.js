@@ -86,6 +86,6 @@ module.exports = async function handler(req, res) {
     return res.status(201).json({ ok: true });
   } catch (error) {
     console.error('Could not save message:', error.message);
-    return res.status(500).json({ ok: false, error: 'Could not save your message. Please try again.', debug: error.message });
+    return res.status(500).json({ ok: false, error: 'Could not save your message. Please try again.', });
   }
 };
